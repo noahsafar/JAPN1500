@@ -1,0 +1,9 @@
+# DUB & Build
+.dub/ or dub.cache created by dub build
+*.o
+*/build
+*.a
+/sdl-dgame
+/sdl-dgame.exe
+/bin/
+obj/

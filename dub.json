@@ -1,0 +1,12 @@
+{
+    "name": "sdl-dgame",
+    "description": "A tiny SDL game that displays a forest background and two movable sprites",
+    "authors": ["noah"],
+    "dependencies": {
+        "bindbc-sdl": "2.2.2",
+        "bindbc-loader": "1.1.5",
+        "bindbc-common": "1.0.5"
+    },
+    "versions": ["SDL_3_0", "SDL_TTF_3_2"],
+    "targetType": "executable"
+}
